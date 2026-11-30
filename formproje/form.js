@@ -52,4 +52,8 @@ document.querySelector(".form").addEventListener("submit", function(e) {
         message.textContent = "Lütfen doğum tarihinizi girin.";
         message.style.color = "red";
         return;
-    }});
+    }
+
+    message.textContent = "Kayıt başarılı!";
+    message.style.color = "lightgreen";
+});
